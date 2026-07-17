@@ -1,1 +1,15 @@
+Day 1 – Networking Fundamentals
 
+Today I learned the basic components of computer networks:
+
+Network – A network is a group of devices connected together to share data, resources, and services.
+IP Address – A unique numerical address assigned to a device so it can communicate with other devices on a network.
+Host – Any device connected to a network, such as a computer, smartphone, or server, that can send or receive data.
+Router – Connects different networks together and forwards data packets between them, such as connecting a home network to the internet.
+Hub – A basic networking device that sends incoming data to all connected devices without checking the destination.
+Bridge – Connects two network segments and filters traffic, forwarding data only when necessary.
+Switch – Connects devices within a local network and sends data only to the intended device using MAC addresses, making communication faster and more efficient.
+Repeater – Receives weak network signals, regenerates them, and retransmits them to extend the network's range.
+What I Learned
+
+Understanding these networking devices and concepts has given me a strong foundation for learning networking and cybersecurity. Next, I plan to learn about the OSI model, TCP/IP, and subnetting.
