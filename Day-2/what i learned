@@ -1,0 +1,22 @@
+# Day 2 - Networking Fundamentals (OSI Model)
+
+Today I completed the OSI (Open Systems Interconnection) Model and strengthened my understanding of networking fundamentals.
+
+## Topics Covered
+- OSI Model (7 Layers)
+- Physical Layer
+- Data Link Layer
+- Network Layer
+- Transport Layer
+- Session Layer
+- Presentation Layer
+- Application Layer
+- Data flow through the OSI Model
+- Roles of networking devices across different layers
+
+## Key Takeaways
+- Understood how data travels across a network.
+- Learned the responsibilities of each OSI layer.
+- Gained a solid foundation for advanced networking and cybersecurity.
+
+Next: TCP/IP Model, IPv4 Addressing, and Subnetting.
