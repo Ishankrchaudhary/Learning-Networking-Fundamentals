@@ -1,0 +1,6 @@
+Day 3 – Networking
+
+Learned how host-to-host communication works.
+Understood the ARP process for IP-to-MAC address resolution.
+Studied how data travels through switches, routers, and the internet.
+Learned how Ethernet switches build MAC address tables and intelligently forward frames to the correct destination.
